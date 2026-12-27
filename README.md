@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ananyo 👋
 
-<!--
-**ananyo05/ananyo05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate at JIIT (class of 2027). I build AI agents and the
+integrations that connect them to real systems.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Urja Meter Ops API**: a documented REST API over a legacy smart-meter portal that had
+  no public API. [Code]((https://github.com/ananyo05/Flock))
+- **[Vera Message Engine](https://github.com/ananyo05/MagicPin)**: grounded merchant messages
+  for the magicpin AI Challenge. Testing with an LLM judge exposed fabricated figures, which I removed.
+- **[RedLoop](https://github.com/ananyo05/Red)**: a testbed for prompt-injection attacks
+  on LLM agents, with an automated red-teamer.
+- **[Bank Transaction System](https://github.com/ananyo05/Bank-Transactions)**: an append-only
+  ledger with idempotent transfers.
+
+## Tools
+
+Python, TypeScript, JavaScript · FastAPI, Node.js, React · LangGraph, LangChain ·
+PostgreSQL, MongoDB, Redis · Docker, AWS
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/ananyo05) · ananyoadhikary128@gmail.com
